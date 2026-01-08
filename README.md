@@ -28,5 +28,5 @@ This project was built as part of learning modern React development, following *
 
 ---
 
-Live demo: [https://worldwise-jonas.netlify.app/](https://fast-react-pizza.netlify.app/)
+Live demo: https://fast-react-pizza.netlify.app/ 
 
